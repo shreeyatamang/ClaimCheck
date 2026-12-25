@@ -1,0 +1,6 @@
+sentence-transformers
+pdfplumber
+pandas
+scikit-learn
+streamlit
+pytest
